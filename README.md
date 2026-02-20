@@ -51,3 +51,9 @@ cd frontend
 npm install
 npm run dev
 ```
+
+## Video Demo
+
+Watch the video demo in this below link 
+Google Drive Link:
+https://drive.google.com/file/d/1XLqk-SX5JFTOcu9k_-HS3r7MJN4ONcVC/view?usp=sharing
